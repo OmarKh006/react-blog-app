@@ -1,161 +1,251 @@
 {
   "bodyTemplate": [
-    { "type": "paragraph", "text": "Traveling is an enriching experience that opens up new horizons, exposes us to different cultures, and creates memories that last a lifetime. However, traveling can also be stressful and overwhelming, especially if you don't plan and prepare adequately. In this blog article, we'll explore tips and tricks for a memorable journey and how to make the most of your travels." },
-    { "type": "paragraph", "text": "One of the most rewarding aspects of traveling is immersing yourself in the local culture and customs. This includes trying local cuisine, attending cultural events and festivals, and interacting with locals. Learning a few phrases in the local language can also go a long way in making connections and showing respect." },
+    {
+      "type": "paragraph",
+      "text": "Traveling is an enriching experience that opens up new horizons, exposes us to different cultures, and creates memories that last a lifetime. However, traveling can also be stressful and overwhelming, especially if you don't plan and prepare adequately. In this blog article, we'll explore tips and tricks for a memorable journey and how to make the most of your travels."
+    },
+    {
+      "type": "paragraph",
+      "text": "One of the most rewarding aspects of traveling is immersing yourself in the local culture and customs. This includes trying local cuisine, attending cultural events and festivals, and interacting with locals. Learning a few phrases in the local language can also go a long way in making connections and showing respect."
+    },
     { "type": "heading", "text": "Research Your Destination" },
-    { "type": "paragraph", "text": "Before embarking on your journey, take the time to research your destination. This includes understanding the local culture, customs, and laws, as well as identifying top attractions, restaurants, and accommodations. Doing so will help you navigate your destination with confidence and avoid any cultural faux pas." },
-    { "type": "paragraph", "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. In hendrerit gravida rutrum quisque non tellus orci ac auctor. Mi ipsum faucibus vitae aliquet nec ullamcorper sit amet. Aenean euismod elementum nisi quis eleifend quam adipiscing vitae. Viverra adipiscing at in tellus." },
+    {
+      "type": "paragraph",
+      "text": "Before embarking on your journey, take the time to research your destination. This includes understanding the local culture, customs, and laws, as well as identifying top attractions, restaurants, and accommodations. Doing so will help you navigate your destination with confidence and avoid any cultural faux pas."
+    },
+    {
+      "type": "paragraph",
+      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. In hendrerit gravida rutrum quisque non tellus orci ac auctor. Mi ipsum faucibus vitae aliquet nec ullamcorper sit amet. Aenean euismod elementum nisi quis eleifend quam adipiscing vitae. Viverra adipiscing at in tellus."
+    },
     { "type": "heading", "text": "Plan Your Itinerary" },
-    { "type": "paragraph", "text": "While it's essential to leave room for spontaneity and unexpected adventures, having a rough itinerary can help you make the most of your time and budget. Identify the must-see sights and experiences and prioritize them according to your interests and preferences. This will help you avoid overscheduling and ensure that you have time to relax and enjoy your journey." },
-    { "type": "paragraph", "text": "Vitae sapien pellentesque habitant morbi tristique. Luctus venenatis lectus magna fringilla. Nec ullamcorper sit amet risus nullam eget felis. Tincidunt arcu non sodales neque sodales ut etiam sit amet." },
-    { "type": "quote", "text": "Traveling can expose you to new environments and potential health risks, so it's crucial to take precautions to stay safe and healthy." },
-    { "type": "image", "src": "https://picsum.photos/seed/traveler-suitcase-sunset/1200/900", "alt": "Traveler walking with a suitcase at sunset" },
-    { "type": "ad", "label": "Advertisement", "text": "You can place ads", "size": "750x100" },
+    {
+      "type": "paragraph",
+      "text": "While it's essential to leave room for spontaneity and unexpected adventures, having a rough itinerary can help you make the most of your time and budget. Identify the must-see sights and experiences and prioritize them according to your interests and preferences. This will help you avoid overscheduling and ensure that you have time to relax and enjoy your journey."
+    },
+    {
+      "type": "paragraph",
+      "text": "Vitae sapien pellentesque habitant morbi tristique. Luctus venenatis lectus magna fringilla. Nec ullamcorper sit amet risus nullam eget felis. Tincidunt arcu non sodales neque sodales ut etiam sit amet."
+    },
+    {
+      "type": "quote",
+      "text": "Traveling can expose you to new environments and potential health risks, so it's crucial to take precautions to stay safe and healthy."
+    },
+    {
+      "type": "image",
+      "src": "https://picsum.photos/seed/traveler-suitcase-sunset/1200/900",
+      "alt": "Traveler walking with a suitcase at sunset"
+    },
+    {
+      "type": "ad",
+      "label": "Advertisement",
+      "text": "You can place ads",
+      "size": "750x100"
+    },
     { "type": "heading", "text": "Pack Lightly and Smartly" },
-    { "type": "paragraph", "text": "Packing can be a daunting task, but with some careful planning and smart choices, you can pack light and efficiently. Start by making a packing list and sticking to it, focusing on versatile and comfortable clothing that can be mixed and matched. Invest in quality luggage and packing organizers to maximize space and minimize wrinkles." },
+    {
+      "type": "paragraph",
+      "text": "Packing can be a daunting task, but with some careful planning and smart choices, you can pack light and efficiently. Start by making a packing list and sticking to it, focusing on versatile and comfortable clothing that can be mixed and matched. Invest in quality luggage and packing organizers to maximize space and minimize wrinkles."
+    },
     { "type": "heading", "text": "Stay Safe and Healthy" },
-    { "type": "paragraph", "text": "Traveling can expose you to new environments and potential health risks, so it's crucial to take precautions to stay safe and healthy. This includes researching any required vaccinations or medications, staying hydrated, washing your hands frequently, and using sunscreen and insect repellent. It's also essential to keep your valuables safe and secure and to be aware of your surroundings at all times." },
+    {
+      "type": "paragraph",
+      "text": "Traveling can expose you to new environments and potential health risks, so it's crucial to take precautions to stay safe and healthy. This includes researching any required vaccinations or medications, staying hydrated, washing your hands frequently, and using sunscreen and insect repellent. It's also essential to keep your valuables safe and secure and to be aware of your surroundings at all times."
+    },
     { "type": "heading", "text": "Immerse Yourself in the Local Culture" },
-    { "type": "paragraph", "text": "One of the most rewarding aspects of traveling is immersing yourself in the local culture and customs. This includes trying local cuisine, attending cultural events and festivals, and interacting with locals. Learning a few phrases in the local language can also go a long way in making connections and showing respect." },
+    {
+      "type": "paragraph",
+      "text": "One of the most rewarding aspects of traveling is immersing yourself in the local culture and customs. This includes trying local cuisine, attending cultural events and festivals, and interacting with locals. Learning a few phrases in the local language can also go a long way in making connections and showing respect."
+    },
     { "type": "heading", "text": "Capture Memories" },
-    { "type": "paragraph", "text": "Finally, don't forget to capture memories of your journey. Whether it's through photographs, journaling, or souvenirs, preserving the moments and experiences of your travels can bring joy and nostalgia for years to come. However, it's also essential to be present in the moment and not let technology distract you from the beauty of your surroundings." },
+    {
+      "type": "paragraph",
+      "text": "Finally, don't forget to capture memories of your journey. Whether it's through photographs, journaling, or souvenirs, preserving the moments and experiences of your travels can bring joy and nostalgia for years to come. However, it's also essential to be present in the moment and not let technology distract you from the beauty of your surroundings."
+    },
     { "type": "heading", "text": "Conclusion:" },
-    { "type": "paragraph", "text": "Traveling is an art form that requires a blend of planning, preparation, and spontaneity. By following these tips and tricks, you can make the most of your journey and create memories that last a lifetime. So pack your bags, embrace the adventure, and enjoy the ride." }
+    {
+      "type": "paragraph",
+      "text": "Traveling is an art form that requires a blend of planning, preparation, and spontaneity. By following these tips and tricks, you can make the most of your journey and create memories that last a lifetime. So pack your bags, embrace the adventure, and enjoy the ride."
+    }
   ],
   "posts": [
     {
       "id": 1,
-      "slug": "impact-of-technology-on-the-workplace-1",
+      "slug": "impact-of-technology-on-the-workplace",
       "category": "Technology",
       "title": "The Impact of Technology on the Workplace: How Technology is Changing",
-      "author": { "name": "Tracey Wilson", "avatar": "https://i.pravatar.cc/150?u=tracey-wilson" },
+      "author": {
+        "name": "Tracey Wilson",
+        "avatar": "https://i.pravatar.cc/150?u=tracey-wilson"
+      },
       "date": "August 20, 2022",
       "coverImage": "https://picsum.photos/seed/beach-aerial/1200/800"
     },
     {
       "id": 2,
-      "slug": "impact-of-technology-on-the-workplace-2",
-      "category": "Technology",
-      "title": "The Impact of Technology on the Workplace: How Technology is Changing",
-      "author": { "name": "Jason Francisco", "avatar": "https://i.pravatar.cc/150?u=jason-francisco" },
-      "date": "August 20, 2022",
+      "slug": "hidden-gems-of-venice",
+      "category": "Travel",
+      "title": "Hidden Gems of Venice: A Local's Guide to the City of Canals",
+      "author": {
+        "name": "Jason Francisco",
+        "avatar": "https://i.pravatar.cc/150?u=jason-francisco"
+      },
+      "date": "August 18, 2022",
       "coverImage": "https://picsum.photos/seed/venice-canal/1200/800"
     },
     {
       "id": 3,
-      "slug": "impact-of-technology-on-the-workplace-3",
-      "category": "Technology",
-      "title": "The Impact of Technology on the Workplace: How Technology is Changing",
-      "author": { "name": "Elizabeth Slavin", "avatar": "https://i.pravatar.cc/150?u=elizabeth-slavin" },
-      "date": "August 20, 2022",
+      "slug": "italy-travel-tips-for-first-timers",
+      "category": "Travel",
+      "title": "10 Travel Tips for First-Time Visitors to Italy",
+      "author": {
+        "name": "Elizabeth Slavin",
+        "avatar": "https://i.pravatar.cc/150?u=elizabeth-slavin"
+      },
+      "date": "August 15, 2022",
       "coverImage": "https://picsum.photos/seed/venice-canal-2/1200/800"
     },
     {
       "id": 4,
-      "slug": "impact-of-technology-on-the-workplace-4",
-      "category": "Technology",
-      "title": "The Impact of Technology on the Workplace: How Technology is Changing",
-      "author": { "name": "Ernie Smith", "avatar": "https://i.pravatar.cc/150?u=ernie-smith" },
-      "date": "August 20, 2022",
+      "slug": "sustainable-living-in-a-countryside-cottage",
+      "category": "Lifestyle",
+      "title": "Sustainable Living: Lessons from a Countryside Cottage",
+      "author": {
+        "name": "Ernie Smith",
+        "avatar": "https://i.pravatar.cc/150?u=ernie-smith"
+      },
+      "date": "August 12, 2022",
       "coverImage": "https://picsum.photos/seed/cottage-garden/1200/800"
     },
     {
       "id": 5,
-      "slug": "impact-of-technology-on-the-workplace-5",
-      "category": "Technology",
-      "title": "The Impact of Technology on the Workplace: How Technology is Changing",
-      "author": { "name": "Eric Smith", "avatar": "https://i.pravatar.cc/150?u=eric-smith" },
-      "date": "August 20, 2022",
+      "slug": "why-you-should-try-mindful-hiking",
+      "category": "Health & Wellness",
+      "title": "Why You Should Try Mindful Hiking This Season",
+      "author": {
+        "name": "Eric Smith",
+        "avatar": "https://i.pravatar.cc/150?u=eric-smith"
+      },
+      "date": "August 10, 2022",
       "coverImage": "https://picsum.photos/seed/rock-cairn-sunset/1200/800"
     },
     {
       "id": 6,
-      "slug": "impact-of-technology-on-the-workplace-6",
-      "category": "Technology",
-      "title": "The Impact of Technology on the Workplace: How Technology is Changing",
-      "author": { "name": "Tracey Wilson", "avatar": "https://i.pravatar.cc/150?u=tracey-wilson" },
-      "date": "August 20, 2022",
+      "slug": "collecting-classic-cars-a-beginners-guide",
+      "category": "Lifestyle",
+      "title": "Collecting Classic Cars: A Beginner's Guide",
+      "author": {
+        "name": "Tracey Wilson",
+        "avatar": "https://i.pravatar.cc/150?u=tracey-wilson"
+      },
+      "date": "August 8, 2022",
       "coverImage": "https://picsum.photos/seed/vintage-car-blue/1200/800"
     },
     {
       "id": 7,
-      "slug": "impact-of-technology-on-the-workplace-7",
+      "slug": "best-mirrorless-cameras-for-travel-photography",
       "category": "Technology",
-      "title": "The Impact of Technology on the Workplace: How Technology is Changing",
-      "author": { "name": "Jason Francisco", "avatar": "https://i.pravatar.cc/150?u=jason-francisco" },
-      "date": "August 20, 2022",
+      "title": "Best Mirrorless Cameras for Travel Photography in 2022",
+      "author": {
+        "name": "Jason Francisco",
+        "avatar": "https://i.pravatar.cc/150?u=jason-francisco"
+      },
+      "date": "August 5, 2022",
       "coverImage": "https://picsum.photos/seed/camera-phone-flatlay/1200/800"
     },
     {
       "id": 8,
-      "slug": "impact-of-technology-on-the-workplace-8",
-      "category": "Technology",
-      "title": "The Impact of Technology on the Workplace: How Technology is Changing",
-      "author": { "name": "Jason Francisco", "avatar": "https://i.pravatar.cc/150?u=jason-francisco" },
-      "date": "August 20, 2022",
+      "slug": "chasing-sunsets-tropical-island-hopping",
+      "category": "Travel",
+      "title": "Chasing Sunsets: Island Hopping in the Tropics",
+      "author": {
+        "name": "Jason Francisco",
+        "avatar": "https://i.pravatar.cc/150?u=jason-francisco"
+      },
+      "date": "August 3, 2022",
       "coverImage": "https://picsum.photos/seed/tropical-island-boat/1200/800"
     },
     {
       "id": 9,
-      "slug": "impact-of-technology-on-the-workplace-9",
+      "slug": "is-the-ps5-still-worth-buying-in-2022",
       "category": "Technology",
-      "title": "The Impact of Technology on the Workplace: How Technology is Changing",
-      "author": { "name": "Ernie Smith", "avatar": "https://i.pravatar.cc/150?u=ernie-smith" },
-      "date": "August 20, 2022",
+      "title": "Is the PS5 Still Worth Buying in 2022?",
+      "author": {
+        "name": "Ernie Smith",
+        "avatar": "https://i.pravatar.cc/150?u=ernie-smith"
+      },
+      "date": "August 1, 2022",
       "coverImage": "https://picsum.photos/seed/ps5-controller/1200/800"
     },
     {
       "id": 10,
-      "slug": "impact-of-technology-on-the-workplace-10",
-      "category": "Technology",
-      "title": "The Impact of Technology on the Workplace: How Technology is Changing",
-      "author": { "name": "Elizabeth Slavin", "avatar": "https://i.pravatar.cc/150?u=elizabeth-slavin" },
-      "date": "August 20, 2022",
+      "slug": "a-weekend-in-budapest",
+      "category": "Travel",
+      "title": "A Weekend in Budapest: What to See and Eat",
+      "author": {
+        "name": "Elizabeth Slavin",
+        "avatar": "https://i.pravatar.cc/150?u=elizabeth-slavin"
+      },
+      "date": "July 29, 2022",
       "coverImage": "https://picsum.photos/seed/budapest-parliament/1200/800"
     },
     {
       "id": 11,
-      "slug": "impact-of-technology-on-the-workplace-11",
-      "category": "Technology",
-      "title": "The Impact of Technology on the Workplace: How Technology is Changing",
-      "author": { "name": "Eric Smith", "avatar": "https://i.pravatar.cc/150?u=eric-smith" },
-      "date": "August 20, 2022",
+      "slug": "training-for-your-first-mountain-trek",
+      "category": "Health & Wellness",
+      "title": "Training for Your First Mountain Trek",
+      "author": {
+        "name": "Eric Smith",
+        "avatar": "https://i.pravatar.cc/150?u=eric-smith"
+      },
+      "date": "July 26, 2022",
       "coverImage": "https://picsum.photos/seed/mountain-hike/1200/800"
     },
     {
       "id": 12,
-      "slug": "impact-of-technology-on-the-workplace-12",
-      "category": "Technology",
-      "title": "The Impact of Technology on the Workplace: How Technology is Changing",
-      "author": { "name": "Ernie Smith", "avatar": "https://i.pravatar.cc/150?u=ernie-smith" },
-      "date": "August 20, 2022",
+      "slug": "the-rise-of-remote-work-in-modern-cities",
+      "category": "Business",
+      "title": "The Rise of Remote Work in Modern Cities",
+      "author": {
+        "name": "Ernie Smith",
+        "avatar": "https://i.pravatar.cc/150?u=ernie-smith"
+      },
+      "date": "July 22, 2022",
       "coverImage": "https://picsum.photos/seed/city-skyline-dusk/1200/800"
     },
     {
       "id": 13,
-      "slug": "impact-of-technology-on-the-workplace-13",
-      "category": "Technology",
-      "title": "The Impact of Technology on the Workplace: How Technology is Changing",
-      "author": { "name": "Tracey Wilson", "avatar": "https://i.pravatar.cc/150?u=tracey-wilson" },
-      "date": "August 20, 2022",
+      "slug": "building-a-productive-morning-routine",
+      "category": "Lifestyle",
+      "title": "Building a Productive Morning Routine That Actually Sticks",
+      "author": {
+        "name": "Tracey Wilson",
+        "avatar": "https://i.pravatar.cc/150?u=tracey-wilson"
+      },
+      "date": "July 19, 2022",
       "coverImage": "https://picsum.photos/seed/coffee-desk-workspace/1200/800"
     },
     {
       "id": 14,
-      "slug": "impact-of-technology-on-the-workplace-14",
-      "category": "Technology",
-      "title": "The Impact of Technology on the Workplace: How Technology is Changing",
-      "author": { "name": "Jason Francisco", "avatar": "https://i.pravatar.cc/150?u=jason-francisco" },
-      "date": "August 20, 2022",
+      "slug": "road-tripping-through-autumn-forests",
+      "category": "Travel",
+      "title": "Road Tripping Through Autumn Forests: A Photo Diary",
+      "author": {
+        "name": "Jason Francisco",
+        "avatar": "https://i.pravatar.cc/150?u=jason-francisco"
+      },
+      "date": "July 15, 2022",
       "coverImage": "https://picsum.photos/seed/forest-road-autumn/1200/800"
     },
     {
       "id": 15,
-      "slug": "impact-of-technology-on-the-workplace-15",
-      "category": "Technology",
-      "title": "The Impact of Technology on the Workplace: How Technology is Changing",
-      "author": { "name": "Elizabeth Slavin", "avatar": "https://i.pravatar.cc/150?u=elizabeth-slavin" },
-      "date": "August 20, 2022",
+      "slug": "coastal-lighthouses-worth-the-detour",
+      "category": "Travel",
+      "title": "Coastal Lighthouses Worth the Detour",
+      "author": {
+        "name": "Elizabeth Slavin",
+        "avatar": "https://i.pravatar.cc/150?u=elizabeth-slavin"
+      },
+      "date": "July 12, 2022",
       "coverImage": "https://picsum.photos/seed/lighthouse-coast/1200/800"
     }
   ]

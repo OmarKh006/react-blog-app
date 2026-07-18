@@ -1,5 +1,14 @@
-function App() {
-  return <h1 className="bg-red-500 text-white text-5xl p-10">Hello</h1>;
-}
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Home from "./layouts/Home";
+import Blog from "./layouts/Blog";
 
-export default App;
+export default function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/blog/:id" element={<Blog />} />
+      </Routes>
+    </BrowserRouter>
+  );
+}
